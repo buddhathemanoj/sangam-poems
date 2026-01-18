@@ -1,2 +1,3 @@
-# sangam-poems
-Next.js 16 app - scaffolded without running npx create-next-app
+# Sangam Poems
+
+A Next.js 16 app scaffolded without using npx create-next-app.
